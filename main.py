@@ -1,3 +1,4 @@
+# Sum every took=<digits>ms value in the input log.
 from glob import*
 from re import*
 f,=glob('/in*/*')
